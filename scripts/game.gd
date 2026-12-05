@@ -108,6 +108,7 @@ func new_game() -> void:
 	ember_buys = 0
 	kills = 0
 	elapsed = 0
+	shadows.clear()
 	load_stage(0)
 
 func make_ui() -> void:
@@ -275,6 +276,10 @@ func show_settings() -> void:
 	button("Resume" if is_instance_valid(hero) else "Back", resume if is_instance_valid(hero) else show_menu)
 
 func load_stage(number: int) -> void:
+	var party := []
+	for ally in shadows:
+		if is_instance_valid(ally):
+			party.append({"name":ally.title, "level":ally.level, "look":ally.look})
 	if is_instance_valid(world):
 		remove_child(world)
 		world.queue_free()
@@ -305,7 +310,10 @@ func load_stage(number: int) -> void:
 	hero.position = Vector3(0, 0.2, 8 if stage == 0 else 5)
 	hero.spawn_position = hero.position
 	equip_weapon()
-	spawn_shadow("Ser Vael", hero.position + Vector3(2, 0, 1))
+	for entry in party:
+		spawn_shadow(entry.name, hero.position + SHADOW_SLOTS[shadows.size() % SHADOW_SLOTS.size()], entry.level, entry.look)
+	if shadows.is_empty():
+		spawn_shadow("Ser Vael", hero.position + SHADOW_SLOTS[0])
 	camera = Camera3D.new()
 	camera.current = true
 	camera.fov = 65
@@ -632,9 +640,21 @@ func spawn_enemy(kind: String, at: Vector3) -> CharacterBody3D:
 	enemies.append(actor)
 	return actor
 
+const SHADOW_SLOTS := [Vector3(1.8, 0, 1.2), Vector3(-1.8, 0, 1.2), Vector3(3.0, 0, -0.4), Vector3(-3.0, 0, -0.4), Vector3(0, 0, 2.8)]
+
+func shadow_slot(ally: Node3D) -> Vector3:
+	return SHADOW_SLOTS[maxi(shadows.find(ally), 0) % SHADOW_SLOTS.size()]
+
+# Older saves did not store a shadow's model, so recover it from its name.
+func shadow_look(title: String) -> String:
+	for pair in [["Imp", "imp"], ["Ghoul", "ghoul"], ["Archer", "archer"], ["Hound", "hound"], ["Warden", "warden"], ["Magus", "magus"]]:
+		if pair[0] in title:
+			return pair[1]
+	return ""
+
 func spawn_shadow(title: String, at: Vector3, shadow_level := 1, look := "") -> void:
 	var ally := Actor.new()
-	ally.look = look
+	ally.look = look if look != "" else shadow_look(title)
 	world.add_child(ally)
 	ally.setup(self, "shadow", title, 180 * (1 + 0.08 * (shadow_level - 1)), 14 * (1 + 0.08 * (shadow_level - 1)), 4.5)
 	ally.level = shadow_level
@@ -1192,7 +1212,7 @@ func load_game() -> void:
 		ally.queue_free()
 	shadows.clear()
 	for entry in data.party:
-		spawn_shadow(entry.name, hero.position + Vector3(2, 0, 1), int(entry.level), str(entry.get("look", "")))
+		spawn_shadow(entry.name, hero.position + SHADOW_SLOTS[shadows.size() % SHADOW_SLOTS.size()], int(entry.level), str(entry.get("look", "")))
 	if shadows.is_empty():
 		spawn_shadow("Ser Vael", hero.position + Vector3(2, 0, 1))
 

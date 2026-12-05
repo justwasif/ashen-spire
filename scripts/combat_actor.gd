@@ -163,7 +163,7 @@ func _physics_process(dt: float) -> void:
 			if respawn_time <= 0:
 				dead = false
 				hp = max_hp
-				global_position = game.hero.global_position + Vector3(1, 0, 1)
+				global_position = game.hero.global_position + game.shadow_slot(self)
 				visual.visible = true
 		else:
 			corpse_time -= dt
@@ -323,7 +323,7 @@ func move_ai(dt: float) -> void:
 				target = ally
 	if not is_instance_valid(target) or target.dead:
 		if friendly:
-			follow_point(game.hero.global_position + Vector3(1.8, 0, 1.2), dt, 2.0)
+			follow_point(game.hero.global_position + game.shadow_slot(self), dt, 0.6)
 		return
 	var distance := global_position.distance_to(target.global_position)
 	if not friendly and distance > (18 if boss else 11):
