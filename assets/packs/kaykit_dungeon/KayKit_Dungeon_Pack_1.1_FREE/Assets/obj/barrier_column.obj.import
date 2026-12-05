@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://tmkiv7yukhv3"
+path="res://.godot/imported/barrier_column.obj-f7004d62b652ed89f6a802e1b8d12433.mesh"
+
+[deps]
+
+files=["res://.godot/imported/barrier_column.obj-f7004d62b652ed89f6a802e1b8d12433.mesh"]
+
+source_file="res://assets/packs/kaykit_dungeon/KayKit_Dungeon_Pack_1.1_FREE/Assets/obj/barrier_column.obj"
+dest_files=["res://.godot/imported/barrier_column.obj-f7004d62b652ed89f6a802e1b8d12433.mesh", "res://.godot/imported/barrier_column.obj-f7004d62b652ed89f6a802e1b8d12433.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

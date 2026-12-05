@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://hh0uqds6crgu"
+path="res://.godot/imported/floor_foundation_front.obj-7bc9077c7a14e71fb53a4e4b98c5f85f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/floor_foundation_front.obj-7bc9077c7a14e71fb53a4e4b98c5f85f.mesh"]
+
+source_file="res://assets/packs/kaykit_dungeon/KayKit_Dungeon_Pack_1.1_FREE/Assets/obj/floor_foundation_front.obj"
+dest_files=["res://.godot/imported/floor_foundation_front.obj-7bc9077c7a14e71fb53a4e4b98c5f85f.mesh", "res://.godot/imported/floor_foundation_front.obj-7bc9077c7a14e71fb53a4e4b98c5f85f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

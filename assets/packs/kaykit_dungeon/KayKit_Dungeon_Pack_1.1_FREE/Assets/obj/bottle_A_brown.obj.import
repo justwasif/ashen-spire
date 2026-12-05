@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c1s4g3mv700fa"
+path="res://.godot/imported/bottle_A_brown.obj-aef00cb1809f5a35ad372b0ec9fa1baa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bottle_A_brown.obj-aef00cb1809f5a35ad372b0ec9fa1baa.mesh"]
+
+source_file="res://assets/packs/kaykit_dungeon/KayKit_Dungeon_Pack_1.1_FREE/Assets/obj/bottle_A_brown.obj"
+dest_files=["res://.godot/imported/bottle_A_brown.obj-aef00cb1809f5a35ad372b0ec9fa1baa.mesh", "res://.godot/imported/bottle_A_brown.obj-aef00cb1809f5a35ad372b0ec9fa1baa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
