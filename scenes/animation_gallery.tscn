@@ -1,0 +1,264 @@
+[gd_scene format=3 uid="uid://b11gs5oot6vwl"]
+
+[ext_resource type="Script" uid="uid://d2j3ep3fcf1si" path="res://scripts/animation_gallery.gd" id="1_h3i6w"]
+[ext_resource type="PackedScene" uid="uid://c6bg8hgw8m7hd" path="res://assets/models/kaela.glb" id="2_eyvyh"]
+[ext_resource type="PackedScene" uid="uid://cwq2k4cd3r83u" path="res://assets/models/ser_vael.glb" id="3_w7ttn"]
+
+[sub_resource type="Environment" id="Environment_inlwe"]
+background_mode = 1
+background_color = Color(0.0627451, 0.07058824, 0.12156863, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6431373, 0.6784314, 0.8352941, 1)
+ambient_light_energy = 0.65
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2uyx2"]
+albedo_color = Color(0.09019608, 0.105882354, 0.17254902, 1)
+roughness = 0.85
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ciryx"]
+size = Vector2(30, 25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eso57"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xsvdo"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s83qq"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_17ila"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nusk2"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hav1x"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f56f7"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_48gi6"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shsak"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4n2ub"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qu102"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_d7rp6"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s83vh"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kxokf"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_24t3o"]
+albedo_color = Color(0.16078432, 0.14901961, 0.23921569, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b8gv3"]
+top_radius = 1.15
+bottom_radius = 1.2
+height = 0.12
+
+[node name="AnimationGallery" type="Node3D" unique_id=303175977]
+script = ExtResource("1_h3i6w")
+
+[node name="@WorldEnvironment@2" type="WorldEnvironment" parent="." unique_id=364226281]
+environment = SubResource("Environment_inlwe")
+
+[node name="@DirectionalLight3D@3" type="DirectionalLight3D" parent="." unique_id=557338303]
+transform = Transform3D(0.8660254, 0.3213938, -0.38302222, 0, 0.76604444, 0.6427876, 0.5, -0.55667037, 0.66341394, 0, 0, 0)
+light_energy = 1.8
+shadow_enabled = true
+
+[node name="@DirectionalLight3D@4" type="DirectionalLight3D" parent="." unique_id=340665206]
+transform = Transform3D(-0.76604444, -0.32139382, 0.5566704, 0, 0.8660254, 0.5, -0.64278764, 0.38302222, -0.66341394, 0, 0, 0)
+light_color = Color(0.57254905, 0.39215687, 0.9372549, 1)
+light_energy = 0.8
+
+[node name="@Camera3D@5" type="Camera3D" parent="." unique_id=1456615230]
+transform = Transform3D(1, 0, 0, 0, 0.90630776, 0.42261827, 0, -0.42261827, 0.90630776, 0, 7, 13)
+projection = 1
+current = true
+size = 8.5
+
+[node name="@MeshInstance3D@6" type="MeshInstance3D" parent="." unique_id=513587948]
+material_override = SubResource("StandardMaterial3D_2uyx2")
+mesh = SubResource("PlaneMesh_ciryx")
+
+[node name="kael_Idle" type="Node3D" parent="." unique_id=1499166451 groups=["gallery_actor"] instance=ExtResource("2_eyvyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 0, 2.2)
+metadata/clip = "Idle"
+
+[node name="@MeshInstance3D@7" type="MeshInstance3D" parent="." unique_id=1249510239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, -0.06, 2.2)
+material_override = SubResource("StandardMaterial3D_eso57")
+mesh = SubResource("CylinderMesh_xsvdo")
+
+[node name="@Label3D@8" type="Label3D" parent="." unique_id=1426586576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 2.45, 2.2)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "KAEL VOSS
+IDLE"
+font_size = 50
+
+[node name="kael_Run" type="Node3D" parent="." unique_id=1825855646 groups=["gallery_actor"] instance=ExtResource("2_eyvyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, 2.2)
+metadata/clip = "Run"
+
+[node name="@MeshInstance3D@9" type="MeshInstance3D" parent="." unique_id=1925900368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, -0.06, 2.2)
+material_override = SubResource("StandardMaterial3D_s83qq")
+mesh = SubResource("CylinderMesh_17ila")
+
+[node name="@Label3D@10" type="Label3D" parent="." unique_id=648012522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 2.45, 2.2)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "KAEL VOSS
+RUN"
+font_size = 50
+
+[node name="kael_Attack" type="Node3D" parent="." unique_id=2116724536 groups=["gallery_actor"] instance=ExtResource("2_eyvyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, 0, 2.2)
+metadata/clip = "Attack"
+
+[node name="@MeshInstance3D@11" type="MeshInstance3D" parent="." unique_id=1160981223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, -0.06, 2.2)
+material_override = SubResource("StandardMaterial3D_nusk2")
+mesh = SubResource("CylinderMesh_hav1x")
+
+[node name="@Label3D@12" type="Label3D" parent="." unique_id=1710682871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, 2.45, 2.2)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "KAEL VOSS
+ATTACK"
+font_size = 50
+
+[node name="kael_Death" type="Node3D" parent="." unique_id=420023176 groups=["gallery_actor"] instance=ExtResource("2_eyvyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0, 2.2)
+metadata/clip = "Death"
+
+[node name="@MeshInstance3D@13" type="MeshInstance3D" parent="." unique_id=1638877533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, -0.06, 2.2)
+material_override = SubResource("StandardMaterial3D_f56f7")
+mesh = SubResource("CylinderMesh_48gi6")
+
+[node name="@Label3D@14" type="Label3D" parent="." unique_id=538300503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 2.45, 2.2)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "KAEL VOSS
+DEATH"
+font_size = 50
+
+[node name="ser_vael_Idle" type="Node3D" parent="." unique_id=1707099870 groups=["gallery_actor"] instance=ExtResource("3_w7ttn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 0, -2.1)
+metadata/clip = "Idle"
+
+[node name="@MeshInstance3D@15" type="MeshInstance3D" parent="." unique_id=904588801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, -0.06, -2.1)
+material_override = SubResource("StandardMaterial3D_shsak")
+mesh = SubResource("CylinderMesh_4n2ub")
+
+[node name="@Label3D@16" type="Label3D" parent="." unique_id=714526540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 2.45, -2.1)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "SER VAEL
+IDLE"
+font_size = 50
+
+[node name="ser_vael_Run" type="Node3D" parent="." unique_id=1744067449 groups=["gallery_actor"] instance=ExtResource("3_w7ttn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, -2.1)
+metadata/clip = "Run"
+
+[node name="@MeshInstance3D@17" type="MeshInstance3D" parent="." unique_id=1641063386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, -0.06, -2.1)
+material_override = SubResource("StandardMaterial3D_qu102")
+mesh = SubResource("CylinderMesh_d7rp6")
+
+[node name="@Label3D@18" type="Label3D" parent="." unique_id=1248544986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 2.45, -2.1)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "SER VAEL
+RUN"
+font_size = 50
+
+[node name="ser_vael_Attack" type="Node3D" parent="." unique_id=365186089 groups=["gallery_actor"] instance=ExtResource("3_w7ttn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, 0, -2.1)
+metadata/clip = "Attack"
+
+[node name="@MeshInstance3D@19" type="MeshInstance3D" parent="." unique_id=1989821575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, -0.06, -2.1)
+material_override = SubResource("StandardMaterial3D_s83vh")
+mesh = SubResource("CylinderMesh_kxokf")
+
+[node name="@Label3D@20" type="Label3D" parent="." unique_id=2100002705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.55, 2.45, -2.1)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "SER VAEL
+ATTACK"
+font_size = 50
+
+[node name="ser_vael_Death" type="Node3D" parent="." unique_id=804615286 groups=["gallery_actor"] instance=ExtResource("3_w7ttn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0, -2.1)
+metadata/clip = "Death"
+
+[node name="@MeshInstance3D@21" type="MeshInstance3D" parent="." unique_id=1306229141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, -0.06, -2.1)
+material_override = SubResource("StandardMaterial3D_24t3o")
+mesh = SubResource("CylinderMesh_b8gv3")
+
+[node name="@Label3D@22" type="Label3D" parent="." unique_id=745042073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 2.45, -2.1)
+billboard = 1
+modulate = Color(0.78431374, 0.70980394, 0.93333334, 1)
+text = "SER VAEL
+DEATH"
+font_size = 50
+
+[node name="@CanvasLayer@23" type="CanvasLayer" parent="." unique_id=2145329242]
+
+[node name="@Label@24" type="Label" parent="@CanvasLayer@23" unique_id=1750587582]
+offset_left = 30.0
+offset_top = 20.0
+offset_right = 30.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 22
+text = "ASHEN SPIRE  /  CHARACTER STUDIES
+CC0 humanoid motion · customised Blender costumes · in-place run preview"
+
+[node name="@Label@25" type="Label" parent="@CanvasLayer@23" unique_id=153352049]
+offset_left = 30.0
+offset_top = 665.0
+offset_right = 30.0
+offset_bottom = 665.0
+text = "SPACE  pause / resume       R  restart all clips       ESC  close gallery"
