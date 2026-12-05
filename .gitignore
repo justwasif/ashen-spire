@@ -1,3 +1,8 @@
 .env.local
 .godot/
 export/
+*.blend1
+__pycache__/
+
+# third-party model that must not be committed
+genshin_impact_-_furina*
